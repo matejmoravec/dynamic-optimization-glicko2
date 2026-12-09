@@ -1,0 +1,35 @@
+Sensitivity of CRS4EAs (Glicko-2) to the set of compared DOAs (CEC2025, all 12 instances)
+Significance: RDmin = 30 (intervals R +- 2RD do not overlap)
+Weak reference: error at the end of every environment = 10 x the largest such error of all the DOAs (loses all its games)
+Strong reference: error at the end of every environment = 0 (wins all its games, except draws with errors below the draw limit 1e-7: 10 of 260400 values)
+
+Order by rating (significant pairs among the DOAs of the tournament):
+  all seven DOAs             AMPPSO_GI 1563.2 > SPSO_AP_AD 1558.0 > AMPPSO_BC 1555.2 > ACFPSO 1537.7 > DPPSO 1534.5 > PSPSO 1396.1 > DUS 1355.3  (10 of 21)
+  without ACFPSO             AMPPSO_GI 1574.8 > AMPPSO_BC 1566.0 > SPSO_AP_AD 1563.7 > DPPSO 1541.6 > PSPSO 1397.6 > DUS 1356.3  (8 of 15)
+  without AMPPSO_BC          AMPPSO_GI 1576.6 > SPSO_AP_AD 1568.7 > ACFPSO 1545.5 > DPPSO 1542.5 > PSPSO 1406.8 > DUS 1359.9  (8 of 15)
+  without AMPPSO_GI          SPSO_AP_AD 1571.6 > AMPPSO_BC 1565.5 > ACFPSO 1546.2 > DPPSO 1543.4 > PSPSO 1410.4 > DUS 1362.8  (8 of 15)
+  without DPPSO              AMPPSO_GI 1573.8 > AMPPSO_BC 1565.1 > SPSO_AP_AD 1563.4 > ACFPSO 1544.9 > PSPSO 1396.8 > DUS 1356.0  (8 of 15)
+  without DUS                AMPPSO_GI 1539.4 > SPSO_AP_AD 1536.0 > AMPPSO_BC 1532.8 > ACFPSO 1515.3 > DPPSO 1511.7 > PSPSO 1364.8  (5 of 15)
+  without PSPSO              SPSO_AP_AD 1544.7 > AMPPSO_GI 1540.7 > AMPPSO_BC 1534.8 > ACFPSO 1523.0 > DPPSO 1519.9 > DUS 1336.9  (5 of 15)
+  without SPSO_AP_AD         AMPPSO_GI 1573.9 > AMPPSO_BC 1567.2 > ACFPSO 1551.1 > DPPSO 1547.6 > PSPSO 1400.3 > DUS 1360.0  (8 of 15)
+  with weak reference        AMPPSO_GI 1628.4 > SPSO_AP_AD 1623.9 > AMPPSO_BC 1621.5 > ACFPSO 1606.5 > DPPSO 1603.7 > PSPSO 1485.1 > DUS 1450.2 > REFERENCE 980.7  (16 of 28)
+  with strong reference      REFERENCE 2019.3 > AMPPSO_GI 1480.0 > SPSO_AP_AD 1475.6 > AMPPSO_BC 1473.2 > ACFPSO 1458.1 > DPPSO 1455.4 > PSPSO 1336.8 > DUS 1301.8  (16 of 28)
+
+Changes for the pairs of the existing DOAs, compared with the tournament of all seven:
+  tournament                  pairs  reversed sig.reversed   sig->not sig   not sig->sig
+  without ACFPSO                 15         1            0              0              0
+      reversed AMPPSO_BC-SPSO_AP_AD: difference -2.8 -> 2.3
+  without AMPPSO_BC              15         0            0              0              0
+  without AMPPSO_GI              15         0            0              0              0
+  without DPPSO                  15         1            0              0              0
+      reversed AMPPSO_BC-SPSO_AP_AD: difference -2.8 -> 1.7
+  without DUS                    15         0            0              0              0
+  without PSPSO                  15         1            0              0              0
+      reversed AMPPSO_GI-SPSO_AP_AD: difference 5.2 -> -3.9
+  without SPSO_AP_AD             15         0            0              0              0
+  with weak reference            21         0            0              1              0
+      lost significance DPPSO-PSPSO: difference 138.3 -> 118.6
+  with strong reference          21         0            0              1              0
+      lost significance DPPSO-PSPSO: difference 138.3 -> 118.6
+
+reversed: pairs whose order by rating is reversed; sig.reversed: of these, pairs that were significant with all seven

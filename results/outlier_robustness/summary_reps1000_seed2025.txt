@@ -1,0 +1,47 @@
+Outlier experiment (CRS4EAs, Glicko-2, CEC2025, all 12 instances)
+Anomalous run: error at the end of every environment = 10.0 x the largest such error of all the DOAs in that environment
+Significance: RDmin = 30; random levels: 1000 repetitions, seed 2025
+
+Original data:
+  AMPPSO_GI   R=1563.2  mean E_BBC=2.9286
+  SPSO_AP_AD  R=1558.0  mean E_BBC=4.0253
+  AMPPSO_BC   R=1555.2  mean E_BBC=3.4508
+  ACFPSO      R=1537.7  mean E_BBC=5.7434
+  DPPSO       R=1534.5  mean E_BBC=5.7517
+  PSPSO       R=1396.1  mean E_BBC=4.1378
+  DUS         R=1355.3  mean E_BBC=6.4018
+  significant pairs: 10
+
+Columns: dR = change of the rating of the DOA with the anomalous runs; rank chg = cases in which its overall rating rank changed;
+  E_BBC x = mean E_BBC over all instances relative to the original; sig changed = cases in which the set of
+  significant pairs (RDmin = 30) changed; inst E_BBC drop = cases in which its rank by mean E_BBC
+  on an instance with an anomalous run got worse
+DOA         level        runs    mean dR   max |dR|   rank chg   mean E_BBC x    max E_BBC x  sig changed inst E_BBC drop
+AMPPSO_GI   1 run           1      -1.57       2.41      0/372           1.27x          2.05x       0/372         372/372 
+AMPPSO_GI   1% (4)          4      -6.25       8.47   1000/1000          2.08x          4.49x       0/1000       1000/1000
+AMPPSO_GI   5% (19)        19     -29.76      33.37   1000/1000          6.18x          9.42x       0/1000       1000/1000
+AMPPSO_GI   10% (37)       37     -57.98      63.33   1000/1000         11.11x         17.24x    1000/1000       1000/1000
+SPSO_AP_AD  1 run           1      -1.55       2.01      0/372           1.20x          1.76x       0/372         372/372 
+SPSO_AP_AD  1% (4)          4      -6.20       7.18   1000/1000          1.79x          3.44x       0/1000       1000/1000
+SPSO_AP_AD  5% (19)        19     -29.51      32.03   1000/1000          4.73x          7.61x       0/1000       1000/1000
+SPSO_AP_AD  10% (37)       37     -57.43      61.01   1000/1000          8.35x         12.30x    1000/1000       1000/1000
+AMPPSO_BC   1 run           1      -1.54       2.30      0/372           1.23x          1.89x       0/372         372/372 
+AMPPSO_BC   1% (4)          4      -6.17       8.01      0/1000          1.92x          3.33x       0/1000       1000/1000
+AMPPSO_BC   5% (19)        19     -29.32      32.14   1000/1000          5.33x          8.46x       0/1000       1000/1000
+AMPPSO_BC   10% (37)       37     -57.18      61.69   1000/1000          9.60x         15.28x    1000/1000       1000/1000
+ACFPSO      1 run           1      -1.50       2.00      0/372           1.14x          1.53x       0/372         341/372 
+ACFPSO      1% (4)          4      -5.99       7.28   1000/1000          1.55x          2.67x       0/1000       1000/1000
+ACFPSO      5% (19)        19     -28.44      32.49   1000/1000          3.62x          6.24x    1000/1000       1000/1000
+ACFPSO      10% (37)       37     -55.34      60.87   1000/1000          6.12x          9.22x    1000/1000       1000/1000
+DPPSO       1 run           1      -1.49       1.97      0/372           1.14x          1.53x       0/372         372/372 
+DPPSO       1% (4)          4      -5.94       7.17      0/1000          1.56x          2.73x       0/1000       1000/1000
+DPPSO       5% (19)        19     -28.28      31.68      0/1000          3.62x          5.54x    1000/1000       1000/1000
+DPPSO       10% (37)       37     -55.10      59.78      0/1000          6.08x          8.50x    1000/1000       1000/1000
+PSPSO       1 run           1      -1.12       2.05      0/372           1.19x          1.75x       0/372         310/372 
+PSPSO       1% (4)          4      -4.49       7.04      0/1000          1.77x          3.46x       0/1000       1000/1000
+PSPSO       5% (19)        19     -21.21      26.10      0/1000          4.63x          6.85x       0/1000       1000/1000
+PSPSO       10% (37)       37     -41.35      47.21   1000/1000          8.12x         11.28x       0/1000       1000/1000
+DUS         1 run           1      -1.01       1.77      0/372           1.12x          1.48x       0/372          93/372 
+DUS         1% (4)          4      -4.02       5.90      0/1000          1.49x          2.21x       0/1000        679/1000
+DUS         5% (19)        19     -19.11      23.22      0/1000          3.35x          5.33x       0/1000        997/1000
+DUS         10% (37)       37     -37.26      42.66      0/1000          5.60x          7.54x       0/1000       1000/1000
