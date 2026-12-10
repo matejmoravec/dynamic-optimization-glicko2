@@ -1,0 +1,375 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" display="block" class="plt-container" width="900.0" height="314.0">
+  <style type="text/css">
+  .plt-container {
+   font-family: Lucida Grande, sans-serif;
+   user-select: none;
+   -webkit-user-select: none;
+   -moz-user-select: none;
+   -ms-user-select: none;
+}
+text {
+   text-rendering: optimizeLegibility;
+}
+#pQ3bgof .plot-title {
+fill: #474747;
+font-weight: normal;
+   font-style: normal;font-family: Lucida Grande, sans-serif;
+font-size: 16.0px;
+
+}
+#pQ3bgof .plot-subtitle {
+fill: #474747;
+font-weight: normal;
+   font-style: normal;font-family: Lucida Grande, sans-serif;
+font-size: 15.0px;
+
+}
+#pQ3bgof .plot-caption {
+fill: #474747;
+font-weight: normal;
+   font-style: normal;font-family: Lucida Grande, sans-serif;
+font-size: 13.0px;
+
+}
+#pQ3bgof .hyperlink-element {
+fill: #118ed8;
+font-weight: normal;
+   font-style: normal;
+}
+#pQ3bgof .legend-title {
+fill: #474747;
+font-weight: normal;
+   font-style: normal;font-family: Lucida Grande, sans-serif;
+font-size: 15.0px;
+
+}
+#pQ3bgof .legend-item {
+fill: #474747;
+font-weight: normal;
+   font-style: normal;font-family: Lucida Grande, sans-serif;
+font-size: 13.0px;
+
+}
+#pQ3bgof .axis-title-x {
+fill: #474747;
+font-weight: normal;
+   font-style: normal;font-family: Lucida Grande, sans-serif;
+font-size: 15.0px;
+
+}
+#pQ3bgof .axis-text-x {
+fill: #474747;
+font-weight: normal;
+   font-style: normal;font-family: Lucida Grande, sans-serif;
+font-size: 13.0px;
+
+}
+#dq8sPcC .axis-tooltip-text-x {
+fill: #ffffff;
+font-weight: normal;
+   font-style: normal;font-family: Lucida Grande, sans-serif;
+font-size: 13.0px;
+
+}
+#pQ3bgof .axis-title-y {
+fill: #474747;
+font-weight: normal;
+   font-style: normal;font-family: Lucida Grande, sans-serif;
+font-size: 15.0px;
+
+}
+#pQ3bgof .axis-text-y {
+fill: #474747;
+font-weight: normal;
+   font-style: normal;font-family: Lucida Grande, sans-serif;
+font-size: 13.0px;
+
+}
+#dq8sPcC .axis-tooltip-text-y {
+fill: #ffffff;
+font-weight: normal;
+   font-style: normal;font-family: Lucida Grande, sans-serif;
+font-size: 13.0px;
+
+}
+#pQ3bgof .facet-strip-text-x {
+fill: #474747;
+font-weight: normal;
+   font-style: normal;font-family: Lucida Grande, sans-serif;
+font-size: 13.0px;
+
+}
+#pQ3bgof .facet-strip-text-y {
+fill: #474747;
+font-weight: normal;
+   font-style: normal;font-family: Lucida Grande, sans-serif;
+font-size: 13.0px;
+
+}
+#dq8sPcC .tooltip-text {
+fill: #474747;
+font-weight: normal;
+   font-style: normal;font-family: Lucida Grande, sans-serif;
+font-size: 13.0px;
+
+}
+#dq8sPcC .tooltip-title {
+fill: #474747;
+font-weight: bold;
+   font-style: normal;font-family: Lucida Grande, sans-serif;
+font-size: 13.0px;
+
+}
+#dq8sPcC .tooltip-label {
+fill: #474747;
+font-weight: bold;
+   font-style: normal;font-family: Lucida Grande, sans-serif;
+font-size: 13.0px;
+
+}
+
+  </style>
+  <g id="pQ3bgof">
+    <path fill-rule="evenodd" fill="rgb(255,255,255)" fill-opacity="1.0" d="M0.0 0.0 L0.0 314.0 L900.0 314.0 L900.0 0.0 Z">
+    </path>
+    <g transform="translate(6.5 6.5 ) ">
+      <g>
+        <g transform="">
+          <g>
+          </g>
+        </g>
+        <g transform="">
+          <g>
+          </g>
+        </g>
+      </g>
+      <g clip-path="url(#cE9elol)" clip-bounds-jfx="[rect (0.0, 0.0), (887.0, 301.0)]">
+        <g transform="">
+          <g>
+            <g>
+              <line x1="205.91071428571428" y1="104.59459459459461" x2="681.0892857142858" y2="104.59459459459461" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="205.91071428571428" y1="104.59459459459461" x2="205.91071428571428" y2="92.97297297297298" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="285.1071428571429" y1="104.59459459459461" x2="285.1071428571429" y2="92.97297297297298" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="364.30357142857144" y1="104.59459459459461" x2="364.30357142857144" y2="92.97297297297298" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="443.5" y1="104.59459459459461" x2="443.5" y2="92.97297297297298" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="522.6964285714286" y1="104.59459459459461" x2="522.6964285714286" y2="92.97297297297298" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="601.8928571428571" y1="104.59459459459461" x2="601.8928571428571" y2="92.97297297297298" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="681.0892857142858" y1="104.59459459459461" x2="681.0892857142858" y2="92.97297297297298" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="245.50892857142858" y1="104.59459459459461" x2="245.50892857142858" y2="98.7837837837838" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="324.7053571428571" y1="104.59459459459461" x2="324.7053571428571" y2="98.7837837837838" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="403.9017857142857" y1="104.59459459459461" x2="403.9017857142857" y2="98.7837837837838" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="483.0982142857143" y1="104.59459459459461" x2="483.0982142857143" y2="98.7837837837838" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="562.2946428571429" y1="104.59459459459461" x2="562.2946428571429" y2="98.7837837837838" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="641.4910714285713" y1="104.59459459459461" x2="641.4910714285713" y2="98.7837837837838" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="205.91071428571428" y1="34.864864864864884" x2="242.89182873155056" y2="34.864864864864884" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="205.91071428571428" y1="40.67567567567569" x2="205.91071428571428" y2="29.054054054054063" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="242.89182873155056" y1="40.67567567567569" x2="242.89182873155056" y2="29.054054054054063" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="302.9902073732719" y1="104.59459459459461" x2="302.9902073732719" y2="173.1621621621622" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="302.9902073732719" y1="173.1621621621622" x2="174.23214285714286" y2="173.1621621621622" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="363.6648905529954" y1="104.59459459459461" x2="363.6648905529954" y2="208.02702702702703" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="363.6648905529954" y1="208.02702702702703" x2="174.23214285714286" y2="208.02702702702703" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="385.38004032258067" y1="104.59459459459461" x2="385.38004032258067" y2="242.8918918918919" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="385.38004032258067" y1="242.8918918918919" x2="174.23214285714286" y2="242.8918918918919" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="456.0607238863287" y1="104.59459459459461" x2="456.0607238863287" y2="277.7567567567568" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="456.0607238863287" y1="277.7567567567568" x2="174.23214285714286" y2="277.7567567567568" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="633.401113671275" y1="104.59459459459461" x2="633.401113671275" y2="173.1621621621622" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="633.401113671275" y1="173.1621621621622" x2="712.7678571428571" y2="173.1621621621622" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="500.3425979262673" y1="104.59459459459461" x2="500.3425979262673" y2="208.02702702702703" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="500.3425979262673" y1="208.02702702702703" x2="712.7678571428571" y2="208.02702702702703" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="462.66042626728114" y1="104.59459459459461" x2="462.66042626728114" y2="242.8918918918919" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+              <line x1="462.66042626728114" y1="242.8918918918919" x2="712.7678571428571" y2="242.8918918918919" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="1.32">
+              </line>
+            </g>
+            <g>
+              <line x1="360.4970334101382" y1="127.83783783783785" x2="388.5478974654378" y2="127.83783783783785" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="5.5">
+              </line>
+              <line x1="452.89286674347153" y1="141.7837837837838" x2="465.8282834101383" y2="141.7837837837838" stroke="rgb(0,0,0)" stroke-opacity="1.0" fill="none" stroke-width="5.5">
+              </line>
+            </g>
+            <g>
+              <g transform="rotate(0.0 205.91071428571428 75.54054054054055 ) ">
+                <g transform="translate(205.91071428571428 79.14054054054054 ) ">
+                  <text style="fill:#474747;font-size:12.0px;font-family:sans-serif;" fill-opacity="1.0" y="0.0" text-anchor="middle">
+                    <tspan>1</tspan>
+                  </text>
+                </g>
+              </g>
+              <g transform="rotate(0.0 285.1071428571429 75.54054054054055 ) ">
+                <g transform="translate(285.1071428571429 79.14054054054054 ) ">
+                  <text style="fill:#474747;font-size:12.0px;font-family:sans-serif;" fill-opacity="1.0" y="0.0" text-anchor="middle">
+                    <tspan>2</tspan>
+                  </text>
+                </g>
+              </g>
+              <g transform="rotate(0.0 364.30357142857144 75.54054054054055 ) ">
+                <g transform="translate(364.30357142857144 79.14054054054054 ) ">
+                  <text style="fill:#474747;font-size:12.0px;font-family:sans-serif;" fill-opacity="1.0" y="0.0" text-anchor="middle">
+                    <tspan>3</tspan>
+                  </text>
+                </g>
+              </g>
+              <g transform="rotate(0.0 443.5 75.54054054054055 ) ">
+                <g transform="translate(443.5 79.14054054054054 ) ">
+                  <text style="fill:#474747;font-size:12.0px;font-family:sans-serif;" fill-opacity="1.0" y="0.0" text-anchor="middle">
+                    <tspan>4</tspan>
+                  </text>
+                </g>
+              </g>
+              <g transform="rotate(0.0 522.6964285714286 75.54054054054055 ) ">
+                <g transform="translate(522.6964285714286 79.14054054054054 ) ">
+                  <text style="fill:#474747;font-size:12.0px;font-family:sans-serif;" fill-opacity="1.0" y="0.0" text-anchor="middle">
+                    <tspan>5</tspan>
+                  </text>
+                </g>
+              </g>
+              <g transform="rotate(0.0 601.8928571428571 75.54054054054055 ) ">
+                <g transform="translate(601.8928571428571 79.14054054054054 ) ">
+                  <text style="fill:#474747;font-size:12.0px;font-family:sans-serif;" fill-opacity="1.0" y="0.0" text-anchor="middle">
+                    <tspan>6</tspan>
+                  </text>
+                </g>
+              </g>
+              <g transform="rotate(0.0 681.0892857142858 75.54054054054055 ) ">
+                <g transform="translate(681.0892857142858 79.14054054054054 ) ">
+                  <text style="fill:#474747;font-size:12.0px;font-family:sans-serif;" fill-opacity="1.0" y="0.0" text-anchor="middle">
+                    <tspan>7</tspan>
+                  </text>
+                </g>
+              </g>
+              <g transform="rotate(0.0 224.40127150863245 15.108108108108112 ) ">
+                <g transform="translate(224.40127150863245 18.708108108108114 ) ">
+                  <text style="fill:#474747;font-size:12.0px;font-family:sans-serif;" fill-opacity="1.0" y="0.0" text-anchor="middle">
+                    <tspan>CD = 0.47</tspan>
+                  </text>
+                </g>
+              </g>
+            </g>
+            <g>
+              <g transform="rotate(0.0 167.89642857142857 173.1621621621622 ) ">
+                <g transform="translate(167.89642857142857 176.76216216216218 ) ">
+                  <text style="fill:#474747;font-size:12.0px;font-family:sans-serif;" fill-opacity="1.0" y="0.0" text-anchor="end">
+                    <tspan>AMPPSO_GI (2.23)</tspan>
+                  </text>
+                </g>
+              </g>
+              <g transform="rotate(0.0 167.89642857142857 208.02702702702703 ) ">
+                <g transform="translate(167.89642857142857 211.62702702702703 ) ">
+                  <text style="fill:#474747;font-size:12.0px;font-family:sans-serif;" fill-opacity="1.0" y="0.0" text-anchor="end">
+                    <tspan>AMPPSO_BC (2.99)</tspan>
+                  </text>
+                </g>
+              </g>
+              <g transform="rotate(0.0 167.89642857142857 242.8918918918919 ) ">
+                <g transform="translate(167.89642857142857 246.4918918918919 ) ">
+                  <text style="fill:#474747;font-size:12.0px;font-family:sans-serif;" fill-opacity="1.0" y="0.0" text-anchor="end">
+                    <tspan>SPSO_AP_AD (3.27)</tspan>
+                  </text>
+                </g>
+              </g>
+              <g transform="rotate(0.0 167.89642857142857 277.7567567567568 ) ">
+                <g transform="translate(167.89642857142857 281.3567567567568 ) ">
+                  <text style="fill:#474747;font-size:12.0px;font-family:sans-serif;" fill-opacity="1.0" y="0.0" text-anchor="end">
+                    <tspan>ACFPSO (4.16)</tspan>
+                  </text>
+                </g>
+              </g>
+            </g>
+            <g>
+              <g transform="rotate(0.0 719.1035714285715 173.1621621621622 ) ">
+                <g transform="translate(719.1035714285715 176.76216216216218 ) ">
+                  <text style="fill:#474747;font-size:12.0px;font-family:sans-serif;" fill-opacity="1.0" y="0.0">
+                    <tspan>DUS (6.40)</tspan>
+                  </text>
+                </g>
+              </g>
+              <g transform="rotate(0.0 719.1035714285715 208.02702702702703 ) ">
+                <g transform="translate(719.1035714285715 211.62702702702703 ) ">
+                  <text style="fill:#474747;font-size:12.0px;font-family:sans-serif;" fill-opacity="1.0" y="0.0">
+                    <tspan>PSPSO (4.72)</tspan>
+                  </text>
+                </g>
+              </g>
+              <g transform="rotate(0.0 719.1035714285715 242.8918918918919 ) ">
+                <g transform="translate(719.1035714285715 246.4918918918919 ) ">
+                  <text style="fill:#474747;font-size:12.0px;font-family:sans-serif;" fill-opacity="1.0" y="0.0">
+                    <tspan>DPPSO (4.24)</tspan>
+                  </text>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+        <defs>
+          <clipPath id="cOgCBS1">
+            <rect x="0.0" y="0.0" width="887.0" height="301.0">
+            </rect>
+          </clipPath>
+        </defs>
+        <defs>
+          <clipPath id="cGjMDrC">
+            <rect x="0.0" y="0.0" width="887.0" height="301.0">
+            </rect>
+          </clipPath>
+        </defs>
+        <defs>
+          <clipPath id="cs5sSU3">
+            <rect x="0.0" y="0.0" width="887.0" height="301.0">
+            </rect>
+          </clipPath>
+        </defs>
+        <defs>
+          <clipPath id="cEKEBmM">
+            <rect x="0.0" y="0.0" width="887.0" height="301.0">
+            </rect>
+          </clipPath>
+        </defs>
+        <defs>
+          <clipPath id="cE9elol">
+            <rect x="0.0" y="0.0" width="887.0" height="301.0">
+            </rect>
+          </clipPath>
+        </defs>
+      </g>
+      <g>
+        <g transform="translate(0.0 301.0 ) ">
+        </g>
+        <g transform="">
+        </g>
+      </g>
+    </g>
+    <path fill="rgb(0,0,0)" fill-opacity="0.0" stroke="rgb(71,71,71)" stroke-opacity="1.0" stroke-width="0.0" d="M0.0 0.0 L0.0 314.0 L900.0 314.0 L900.0 0.0 Z" pointer-events="none">
+    </path>
+  </g>
+  <g id="dq8sPcC">
+  </g>
+</svg>

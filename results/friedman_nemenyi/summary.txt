@@ -1,0 +1,400 @@
+Friedman test with the Nemenyi post-hoc test compared with R_G2 (CEC2025)
+Value: E_BBC of a run (mean over its environments of the error at the end of the environment); rank 1 = lowest E_BBC, ties get the average rank
+Friedman: alpha = 0.05, chi-square with 6 degrees of freedom (tie-corrected)
+Nemenyi: CD = q * sqrt(k(k+1)/(6N)), q = 2.948 for k = 7; applied only if the Friedman test is significant
+R_G2: intervals R +- 2RD do not overlap, RDmin = 30
+
+=== All 12 instances ===
+Blocks: 12 instances (mean E_BBC over the runs)
+  N = 12, chi2 = 40.7143, p = 3.2962e-07, CD = 2.5999
+  DOA                 mean         SE     median  mean rank
+  AMPPSO_GI         2.9286     1.0655     1.4182      1.667
+  SPSO_AP_AD        4.0253     1.8977     1.5489      2.667
+  AMPPSO_BC         3.4508     1.3763     1.6164      3.083
+  ACFPSO            5.7434     3.1583     1.7387      4.583
+  DPPSO             5.7517     3.1135     1.7688      4.583
+  PSPSO             4.1378     1.0834     3.4059      4.917
+  DUS               6.4018     1.3577     4.2019      6.500
+  differences of the mean ranks (* = greater than CD):
+                AMPPSO_GI  SPSO_AP_AD   AMPPSO_BC      ACFPSO       DPPSO       PSPSO         DUS
+  AMPPSO_GI             -      1.000       1.417       2.917*      2.917*      3.250*      4.833*
+  SPSO_AP_AD       1.000            -      0.417       1.917       1.917       2.250       3.833*
+  AMPPSO_BC        1.417       0.417            -      1.500       1.500       1.833       3.417*
+  ACFPSO           2.917*      1.917       1.500            -      0.000       0.333       1.917 
+  DPPSO            2.917*      1.917       1.500       0.000            -      0.333       1.917 
+  PSPSO            3.250*      2.250       1.833       0.333       0.333            -      1.583 
+  DUS              4.833*      3.833*      3.417*      1.917       1.917       1.583            -
+  mean ranks: AMPPSO_GI 1.667 < SPSO_AP_AD 2.667 < AMPPSO_BC 3.083 < ACFPSO 4.583 < DPPSO 4.583 < PSPSO 4.917 < DUS 6.500
+  R_G2:       AMPPSO_GI 1563.2 > SPSO_AP_AD 1558.0 > AMPPSO_BC 1555.2 > ACFPSO 1537.7 > DPPSO 1534.5 > PSPSO 1396.1 > DUS 1355.3
+  same order: true
+  significant pairs: Friedman+Nemenyi 6, R_G2 10, both 4
+    both:               AMPPSO_BC-DUS, AMPPSO_GI-DUS, AMPPSO_GI-PSPSO, DUS-SPSO_AP_AD
+    only Friedman:      ACFPSO-AMPPSO_GI, AMPPSO_GI-DPPSO
+    only R_G2:          ACFPSO-DUS, ACFPSO-PSPSO, AMPPSO_BC-PSPSO, DPPSO-DUS, DPPSO-PSPSO, PSPSO-SPSO_AP_AD
+
+Blocks: 372 (instance, run) pairs
+  N = 372, chi2 = 880.9263, p = 4.9895e-187, CD = 0.4670
+  DOA                 mean         SE     median  mean rank
+  AMPPSO_GI         2.9286     0.1881     1.5321      2.226
+  AMPPSO_BC         3.4508     0.2476     1.7183      2.992
+  SPSO_AP_AD        4.0253     0.3321     1.6879      3.266
+  ACFPSO            5.7434     0.5829     1.9280      4.159
+  DPPSO             5.7517     0.5608     1.9137      4.242
+  PSPSO             4.1378     0.1969     3.1945      4.718
+  DUS               6.4018     0.2422     4.2781      6.398
+  differences of the mean ranks (* = greater than CD):
+                AMPPSO_GI   AMPPSO_BC  SPSO_AP_AD      ACFPSO       DPPSO       PSPSO         DUS
+  AMPPSO_GI             -      0.766*      1.040*      1.933*      2.016*      2.492*      4.172*
+  AMPPSO_BC        0.766*           -      0.274       1.167*      1.250*      1.726*      3.406*
+  SPSO_AP_AD       1.040*      0.274            -      0.892*      0.976*      1.452*      3.132*
+  ACFPSO           1.933*      1.167*      0.892*           -      0.083       0.559*      2.239*
+  DPPSO            2.016*      1.250*      0.976*      0.083            -      0.476*      2.156*
+  PSPSO            2.492*      1.726*      1.452*      0.559*      0.476*           -      1.680*
+  DUS              4.172*      3.406*      3.132*      2.239*      2.156*      1.680*           -
+  mean ranks: AMPPSO_GI 2.226 < AMPPSO_BC 2.992 < SPSO_AP_AD 3.266 < ACFPSO 4.159 < DPPSO 4.242 < PSPSO 4.718 < DUS 6.398
+  R_G2:       AMPPSO_GI 1563.2 > SPSO_AP_AD 1558.0 > AMPPSO_BC 1555.2 > ACFPSO 1537.7 > DPPSO 1534.5 > PSPSO 1396.1 > DUS 1355.3
+  same order: false
+  significant pairs: Friedman+Nemenyi 19, R_G2 10, both 10
+    both:               ACFPSO-DUS, ACFPSO-PSPSO, AMPPSO_BC-DUS, AMPPSO_BC-PSPSO, AMPPSO_GI-DUS, AMPPSO_GI-PSPSO, DPPSO-DUS, DPPSO-PSPSO, DUS-SPSO_AP_AD, PSPSO-SPSO_AP_AD
+    only Friedman:      ACFPSO-AMPPSO_BC, ACFPSO-AMPPSO_GI, ACFPSO-SPSO_AP_AD, AMPPSO_BC-AMPPSO_GI, AMPPSO_BC-DPPSO, AMPPSO_GI-DPPSO, AMPPSO_GI-SPSO_AP_AD, DPPSO-SPSO_AP_AD, DUS-PSPSO
+    only R_G2:          -
+
+=== Per instance (blocks: 31 runs) ===
+F1
+  N = 31, chi2 = 122.8203, p = 4.1640e-24, CD = 1.6176
+  DOA                 mean         SE     median  mean rank
+  AMPPSO_BC         0.5686     0.0408     0.4971      1.839
+  AMPPSO_GI         0.5629     0.0360     0.5087      1.871
+  ACFPSO            0.9043     0.0647     0.8305      3.903
+  DPPSO             0.9939     0.0743     0.9118      4.226
+  PSPSO             1.1151     0.1085     0.8506      4.581
+  SPSO_AP_AD        1.0802     0.0769     0.9668      4.677
+  DUS               3.3899     0.2264     3.1865      6.903
+  differences of the mean ranks (* = greater than CD):
+                AMPPSO_BC   AMPPSO_GI      ACFPSO       DPPSO       PSPSO  SPSO_AP_AD         DUS
+  AMPPSO_BC             -      0.032       2.065*      2.387*      2.742*      2.839*      5.065*
+  AMPPSO_GI        0.032            -      2.032*      2.355*      2.710*      2.806*      5.032*
+  ACFPSO           2.065*      2.032*           -      0.323       0.677       0.774       3.000*
+  DPPSO            2.387*      2.355*      0.323            -      0.355       0.452       2.677*
+  PSPSO            2.742*      2.710*      0.677       0.355            -      0.097       2.323*
+  SPSO_AP_AD       2.839*      2.806*      0.774       0.452       0.097            -      2.226*
+  DUS              5.065*      5.032*      3.000*      2.677*      2.323*      2.226*           -
+  mean ranks: AMPPSO_BC 1.839 < AMPPSO_GI 1.871 < ACFPSO 3.903 < DPPSO 4.226 < PSPSO 4.581 < SPSO_AP_AD 4.677 < DUS 6.903
+  R_G2:       AMPPSO_BC 1616.7 > AMPPSO_GI 1573.9 > ACFPSO 1555.4 > DPPSO 1549.4 > SPSO_AP_AD 1516.3 > DUS 1378.1 > PSPSO 1310.4
+  same order: false
+  significant pairs: Friedman+Nemenyi 14, R_G2 10, both 7
+    both:               ACFPSO-DUS, AMPPSO_BC-DUS, AMPPSO_BC-PSPSO, AMPPSO_GI-DUS, AMPPSO_GI-PSPSO, DPPSO-DUS, DUS-SPSO_AP_AD
+    only Friedman:      ACFPSO-AMPPSO_BC, ACFPSO-AMPPSO_GI, AMPPSO_BC-DPPSO, AMPPSO_BC-SPSO_AP_AD, AMPPSO_GI-DPPSO, AMPPSO_GI-SPSO_AP_AD, DUS-PSPSO
+    only R_G2:          ACFPSO-PSPSO, DPPSO-PSPSO, PSPSO-SPSO_AP_AD
+
+F2
+  N = 31, chi2 = 123.2212, p = 3.4295e-24, CD = 1.6176
+  DOA                 mean         SE     median  mean rank
+  AMPPSO_GI         0.6927     0.0437     0.6470      1.871
+  AMPPSO_BC         0.7610     0.0459     0.7068      2.323
+  SPSO_AP_AD        1.0110     0.0653     0.9284      3.613
+  ACFPSO            1.0865     0.0832     0.9765      3.677
+  DPPSO             1.1519     0.0729     1.0458      4.000
+  PSPSO             2.0534     0.1415     2.0897      5.645
+  DUS               3.4757     0.1261     3.4050      6.871
+  differences of the mean ranks (* = greater than CD):
+                AMPPSO_GI   AMPPSO_BC  SPSO_AP_AD      ACFPSO       DPPSO       PSPSO         DUS
+  AMPPSO_GI             -      0.452       1.742*      1.806*      2.129*      3.774*      5.000*
+  AMPPSO_BC        0.452            -      1.290       1.355       1.677*      3.323*      4.548*
+  SPSO_AP_AD       1.742*      1.290            -      0.065       0.387       2.032*      3.258*
+  ACFPSO           1.806*      1.355       0.065            -      0.323       1.968*      3.194*
+  DPPSO            2.129*      1.677*      0.387       0.323            -      1.645*      2.871*
+  PSPSO            3.774*      3.323*      2.032*      1.968*      1.645*           -      1.226 
+  DUS              5.000*      4.548*      3.258*      3.194*      2.871*      1.226            -
+  mean ranks: AMPPSO_GI 1.871 < AMPPSO_BC 2.323 < SPSO_AP_AD 3.613 < ACFPSO 3.677 < DPPSO 4.000 < PSPSO 5.645 < DUS 6.871
+  R_G2:       ACFPSO 1593.2 > AMPPSO_BC 1582.4 > DPPSO 1568.7 > SPSO_AP_AD 1567.9 > AMPPSO_GI 1536.5 > DUS 1343.8 > PSPSO 1307.5
+  same order: false
+  significant pairs: Friedman+Nemenyi 14, R_G2 10, both 10
+    both:               ACFPSO-DUS, ACFPSO-PSPSO, AMPPSO_BC-DUS, AMPPSO_BC-PSPSO, AMPPSO_GI-DUS, AMPPSO_GI-PSPSO, DPPSO-DUS, DPPSO-PSPSO, DUS-SPSO_AP_AD, PSPSO-SPSO_AP_AD
+    only Friedman:      ACFPSO-AMPPSO_GI, AMPPSO_BC-DPPSO, AMPPSO_GI-DPPSO, AMPPSO_GI-SPSO_AP_AD
+    only R_G2:          -
+
+F3
+  N = 31, chi2 = 136.8802, p = 4.5617e-27, CD = 1.6176
+  DOA                 mean         SE     median  mean rank
+  AMPPSO_GI         1.1431     0.0424     1.0907      1.806
+  AMPPSO_BC         1.2662     0.0495     1.1788      2.645
+  SPSO_AP_AD        1.3024     0.0541     1.2773      2.839
+  ACFPSO            1.5078     0.0605     1.4803      3.677
+  DPPSO             1.6050     0.0680     1.6867      4.032
+  PSPSO             3.5605     0.1160     3.5752      6.452
+  DUS               3.7392     0.1058     3.7081      6.548
+  differences of the mean ranks (* = greater than CD):
+                AMPPSO_GI   AMPPSO_BC  SPSO_AP_AD      ACFPSO       DPPSO       PSPSO         DUS
+  AMPPSO_GI             -      0.839       1.032       1.871*      2.226*      4.645*      4.742*
+  AMPPSO_BC        0.839            -      0.194       1.032       1.387       3.806*      3.903*
+  SPSO_AP_AD       1.032       0.194            -      0.839       1.194       3.613*      3.710*
+  ACFPSO           1.871*      1.032       0.839            -      0.355       2.774*      2.871*
+  DPPSO            2.226*      1.387       1.194       0.355            -      2.419*      2.516*
+  PSPSO            4.645*      3.806*      3.613*      2.774*      2.419*           -      0.097 
+  DUS              4.742*      3.903*      3.710*      2.871*      2.516*      0.097            -
+  mean ranks: AMPPSO_GI 1.806 < AMPPSO_BC 2.645 < SPSO_AP_AD 2.839 < ACFPSO 3.677 < DPPSO 4.032 < PSPSO 6.452 < DUS 6.548
+  R_G2:       SPSO_AP_AD 1611.2 > ACFPSO 1594.0 > DPPSO 1577.0 > AMPPSO_GI 1551.4 > AMPPSO_BC 1549.0 > DUS 1331.0 > PSPSO 1286.4
+  same order: false
+  significant pairs: Friedman+Nemenyi 12, R_G2 10, both 10
+    both:               ACFPSO-DUS, ACFPSO-PSPSO, AMPPSO_BC-DUS, AMPPSO_BC-PSPSO, AMPPSO_GI-DUS, AMPPSO_GI-PSPSO, DPPSO-DUS, DPPSO-PSPSO, DUS-SPSO_AP_AD, PSPSO-SPSO_AP_AD
+    only Friedman:      ACFPSO-AMPPSO_GI, AMPPSO_GI-DPPSO
+    only R_G2:          -
+
+F4
+  N = 31, chi2 = 138.3871, p = 2.1942e-27, CD = 1.6176
+  DOA                 mean         SE     median  mean rank
+  AMPPSO_GI         1.3179     0.0239     1.3138      1.516
+  SPSO_AP_AD        1.5188     0.0417     1.5231      3.032
+  AMPPSO_BC         1.5197     0.0385     1.4566      3.065
+  ACFPSO            1.6555     0.0614     1.6192      3.419
+  DPPSO             1.6805     0.0445     1.6547      3.968
+  DUS               3.4406     0.0750     3.4984      6.419
+  PSPSO             3.7306     0.1210     3.6319      6.581
+  differences of the mean ranks (* = greater than CD):
+                AMPPSO_GI  SPSO_AP_AD   AMPPSO_BC      ACFPSO       DPPSO         DUS       PSPSO
+  AMPPSO_GI             -      1.516       1.548       1.903*      2.452*      4.903*      5.065*
+  SPSO_AP_AD       1.516            -      0.032       0.387       0.935       3.387*      3.548*
+  AMPPSO_BC        1.548       0.032            -      0.355       0.903       3.355*      3.516*
+  ACFPSO           1.903*      0.387       0.355            -      0.548       3.000*      3.161*
+  DPPSO            2.452*      0.935       0.903       0.548            -      2.452*      2.613*
+  DUS              4.903*      3.387*      3.355*      3.000*      2.452*           -      0.161 
+  PSPSO            5.065*      3.548*      3.516*      3.161*      2.613*      0.161            -
+  mean ranks: AMPPSO_GI 1.516 < SPSO_AP_AD 3.032 < AMPPSO_BC 3.065 < ACFPSO 3.419 < DPPSO 3.968 < DUS 6.419 < PSPSO 6.581
+  R_G2:       ACFPSO 1590.9 > SPSO_AP_AD 1590.3 > DPPSO 1582.6 > AMPPSO_GI 1553.6 > AMPPSO_BC 1537.9 > DUS 1353.4 > PSPSO 1291.3
+  same order: false
+  significant pairs: Friedman+Nemenyi 12, R_G2 10, both 10
+    both:               ACFPSO-DUS, ACFPSO-PSPSO, AMPPSO_BC-DUS, AMPPSO_BC-PSPSO, AMPPSO_GI-DUS, AMPPSO_GI-PSPSO, DPPSO-DUS, DPPSO-PSPSO, DUS-SPSO_AP_AD, PSPSO-SPSO_AP_AD
+    only Friedman:      ACFPSO-AMPPSO_GI, AMPPSO_GI-DPPSO
+    only R_G2:          -
+
+F5
+  N = 31, chi2 = 142.5760, p = 2.8654e-28, CD = 1.6176
+  DOA                 mean         SE     median  mean rank
+  AMPPSO_GI         1.5186     0.0183     1.5260      1.774
+  SPSO_AP_AD        1.5790     0.0290     1.5515      2.355
+  AMPPSO_BC         1.7130     0.0387     1.7005      3.000
+  ACFPSO            1.8219     0.0436     1.7932      3.839
+  DPPSO             1.8571     0.0472     1.8848      4.032
+  DUS               3.1068     0.0670     3.0946      6.129
+  PSPSO             3.9906     0.1342     3.8965      6.871
+  differences of the mean ranks (* = greater than CD):
+                AMPPSO_GI  SPSO_AP_AD   AMPPSO_BC      ACFPSO       DPPSO         DUS       PSPSO
+  AMPPSO_GI             -      0.581       1.226       2.065*      2.258*      4.355*      5.097*
+  SPSO_AP_AD       0.581            -      0.645       1.484       1.677*      3.774*      4.516*
+  AMPPSO_BC        1.226       0.645            -      0.839       1.032       3.129*      3.871*
+  ACFPSO           2.065*      1.484       0.839            -      0.194       2.290*      3.032*
+  DPPSO            2.258*      1.677*      1.032       0.194            -      2.097*      2.839*
+  DUS              4.355*      3.774*      3.129*      2.290*      2.097*           -      0.742 
+  PSPSO            5.097*      4.516*      3.871*      3.032*      2.839*      0.742            -
+  mean ranks: AMPPSO_GI 1.774 < SPSO_AP_AD 2.355 < AMPPSO_BC 3.000 < ACFPSO 3.839 < DPPSO 4.032 < DUS 6.129 < PSPSO 6.871
+  R_G2:       SPSO_AP_AD 1607.4 > ACFPSO 1575.1 > DPPSO 1573.6 > AMPPSO_GI 1550.4 > AMPPSO_BC 1539.1 > DUS 1380.2 > PSPSO 1274.1
+  same order: false
+  significant pairs: Friedman+Nemenyi 13, R_G2 10, both 10
+    both:               ACFPSO-DUS, ACFPSO-PSPSO, AMPPSO_BC-DUS, AMPPSO_BC-PSPSO, AMPPSO_GI-DUS, AMPPSO_GI-PSPSO, DPPSO-DUS, DPPSO-PSPSO, DUS-SPSO_AP_AD, PSPSO-SPSO_AP_AD
+    only Friedman:      ACFPSO-AMPPSO_GI, AMPPSO_GI-DPPSO, DPPSO-SPSO_AP_AD
+    only R_G2:          -
+
+F6
+  N = 31, chi2 = 104.1843, p = 3.3562e-20, CD = 1.6176
+  DOA                 mean         SE     median  mean rank
+  SPSO_AP_AD        1.2447     0.0878     1.0995      2.387
+  AMPPSO_GI         1.2608     0.0504     1.2626      2.871
+  AMPPSO_BC         1.3162     0.0791     1.2890      2.968
+  DPPSO             1.4887     0.0768     1.3364      3.613
+  ACFPSO            1.6415     0.1148     1.5686      3.903
+  PSPSO             2.3264     0.1253     2.3719      5.258
+  DUS               4.9277     0.1499     4.8807      7.000
+  differences of the mean ranks (* = greater than CD):
+               SPSO_AP_AD   AMPPSO_GI   AMPPSO_BC       DPPSO      ACFPSO       PSPSO         DUS
+  SPSO_AP_AD            -      0.484       0.581       1.226       1.516       2.871*      4.613*
+  AMPPSO_GI        0.484            -      0.097       0.742       1.032       2.387*      4.129*
+  AMPPSO_BC        0.581       0.097            -      0.645       0.935       2.290*      4.032*
+  DPPSO            1.226       0.742       0.645            -      0.290       1.645*      3.387*
+  ACFPSO           1.516       1.032       0.935       0.290            -      1.355       3.097*
+  PSPSO            2.871*      2.387*      2.290*      1.645*      1.355            -      1.742*
+  DUS              4.613*      4.129*      4.032*      3.387*      3.097*      1.742*           -
+  mean ranks: SPSO_AP_AD 2.387 < AMPPSO_GI 2.871 < AMPPSO_BC 2.968 < DPPSO 3.613 < ACFPSO 3.903 < PSPSO 5.258 < DUS 7.000
+  R_G2:       SPSO_AP_AD 1624.0 > DPPSO 1612.6 > ACFPSO 1593.7 > AMPPSO_BC 1516.3 > AMPPSO_GI 1512.1 > PSPSO 1338.9 > DUS 1302.4
+  same order: false
+  significant pairs: Friedman+Nemenyi 10, R_G2 10, both 9
+    both:               ACFPSO-DUS, AMPPSO_BC-DUS, AMPPSO_BC-PSPSO, AMPPSO_GI-DUS, AMPPSO_GI-PSPSO, DPPSO-DUS, DPPSO-PSPSO, DUS-SPSO_AP_AD, PSPSO-SPSO_AP_AD
+    only Friedman:      DUS-PSPSO
+    only R_G2:          ACFPSO-PSPSO
+
+F7
+  N = 31, chi2 = 87.1521, p = 1.1818e-16, CD = 1.6176
+  DOA                 mean         SE     median  mean rank
+  SPSO_AP_AD        2.4008     0.1256     2.3560      2.323
+  AMPPSO_GI         2.5783     0.0980     2.5359      3.000
+  ACFPSO            2.9980     0.1733     2.7452      3.677
+  DPPSO             2.9098     0.1497     2.7455      3.742
+  AMPPSO_BC         2.9205     0.1482     2.7659      3.903
+  PSPSO             3.2512     0.1569     3.0431      4.355
+  DUS               6.6421     0.2349     6.3184      7.000
+  differences of the mean ranks (* = greater than CD):
+               SPSO_AP_AD   AMPPSO_GI      ACFPSO       DPPSO   AMPPSO_BC       PSPSO         DUS
+  SPSO_AP_AD            -      0.677       1.355       1.419       1.581       2.032*      4.677*
+  AMPPSO_GI        0.677            -      0.677       0.742       0.903       1.355       4.000*
+  ACFPSO           1.355       0.677            -      0.065       0.226       0.677       3.323*
+  DPPSO            1.419       0.742       0.065            -      0.161       0.613       3.258*
+  AMPPSO_BC        1.581       0.903       0.226       0.161            -      0.452       3.097*
+  PSPSO            2.032*      1.355       0.677       0.613       0.452            -      2.645*
+  DUS              4.677*      4.000*      3.323*      3.258*      3.097*      2.645*           -
+  mean ranks: SPSO_AP_AD 2.323 < AMPPSO_GI 3.000 < ACFPSO 3.677 < DPPSO 3.742 < AMPPSO_BC 3.903 < PSPSO 4.355 < DUS 7.000
+  R_G2:       DPPSO 1602.8 > SPSO_AP_AD 1593.5 > ACFPSO 1590.7 > AMPPSO_GI 1511.1 > AMPPSO_BC 1496.4 > PSPSO 1416.4 > DUS 1289.1
+  same order: false
+  significant pairs: Friedman+Nemenyi 7, R_G2 9, both 7
+    both:               ACFPSO-DUS, AMPPSO_BC-DUS, AMPPSO_GI-DUS, DPPSO-DUS, DUS-PSPSO, DUS-SPSO_AP_AD, PSPSO-SPSO_AP_AD
+    only Friedman:      -
+    only R_G2:          ACFPSO-PSPSO, DPPSO-PSPSO
+
+F8
+  N = 31, chi2 = 85.8664, p = 2.1834e-16, CD = 1.6176
+  DOA                 mean         SE     median  mean rank
+  SPSO_AP_AD        4.3499     0.2409     4.2506      2.452
+  PSPSO             4.4149     0.1865     4.5809      3.129
+  AMPPSO_GI         4.6218     0.1607     4.5540      3.355
+  AMPPSO_BC         4.8239     0.1372     4.8508      3.613
+  ACFPSO            5.3892     0.3585     5.0070      4.000
+  DPPSO             6.0467     0.3708     5.5251      4.452
+  DUS              13.8364     0.2986    13.6065      7.000
+  differences of the mean ranks (* = greater than CD):
+               SPSO_AP_AD       PSPSO   AMPPSO_GI   AMPPSO_BC      ACFPSO       DPPSO         DUS
+  SPSO_AP_AD            -      0.677       0.903       1.161       1.548       2.000*      4.548*
+  PSPSO            0.677            -      0.226       0.484       0.871       1.323       3.871*
+  AMPPSO_GI        0.903       0.226            -      0.258       0.645       1.097       3.645*
+  AMPPSO_BC        1.161       0.484       0.258            -      0.387       0.839       3.387*
+  ACFPSO           1.548       0.871       0.645       0.387            -      0.452       3.000*
+  DPPSO            2.000*      1.323       1.097       0.839       0.452            -      2.548*
+  DUS              4.548*      3.871*      3.645*      3.387*      3.000*      2.548*           -
+  mean ranks: SPSO_AP_AD 2.452 < PSPSO 3.129 < AMPPSO_GI 3.355 < AMPPSO_BC 3.613 < ACFPSO 4.000 < DPPSO 4.452 < DUS 7.000
+  R_G2:       SPSO_AP_AD 1589.7 > ACFPSO 1577.3 > AMPPSO_BC 1570.9 > AMPPSO_GI 1559.3 > DPPSO 1557.9 > PSPSO 1535.1 > DUS 1109.7
+  same order: false
+  significant pairs: Friedman+Nemenyi 7, R_G2 6, both 6
+    both:               ACFPSO-DUS, AMPPSO_BC-DUS, AMPPSO_GI-DUS, DPPSO-DUS, DUS-PSPSO, DUS-SPSO_AP_AD
+    only Friedman:      DPPSO-SPSO_AP_AD
+    only R_G2:          -
+
+F9
+  N = 31, chi2 = 123.6636, p = 2.7684e-24, CD = 1.6176
+  DOA                 mean         SE     median  mean rank
+  AMPPSO_GI         3.1209     0.1340     3.1078      1.226
+  AMPPSO_BC         3.9896     0.1871     3.7434      2.548
+  SPSO_AP_AD        4.9212     0.2018     4.8693      3.548
+  PSPSO             4.9862     0.1862     4.9234      3.677
+  DPPSO             7.4921     0.4372     7.2606      5.452
+  ACFPSO            7.4406     0.5004     6.7883      5.548
+  DUS               8.1073     0.3445     8.2690      6.000
+  differences of the mean ranks (* = greater than CD):
+                AMPPSO_GI   AMPPSO_BC  SPSO_AP_AD       PSPSO       DPPSO      ACFPSO         DUS
+  AMPPSO_GI             -      1.323       2.323*      2.452*      4.226*      4.323*      4.774*
+  AMPPSO_BC        1.323            -      1.000       1.129       2.903*      3.000*      3.452*
+  SPSO_AP_AD       2.323*      1.000            -      0.129       1.903*      2.000*      2.452*
+  PSPSO            2.452*      1.129       0.129            -      1.774*      1.871*      2.323*
+  DPPSO            4.226*      2.903*      1.903*      1.774*           -      0.097       0.548 
+  ACFPSO           4.323*      3.000*      2.000*      1.871*      0.097            -      0.452 
+  DUS              4.774*      3.452*      2.452*      2.323*      0.548       0.452            -
+  mean ranks: AMPPSO_GI 1.226 < AMPPSO_BC 2.548 < SPSO_AP_AD 3.548 < PSPSO 3.677 < DPPSO 5.452 < ACFPSO 5.548 < DUS 6.000
+  R_G2:       AMPPSO_GI 1685.0 > AMPPSO_BC 1638.9 > SPSO_AP_AD 1511.1 > ACFPSO 1446.8 > DPPSO 1445.6 > PSPSO 1407.2 > DUS 1365.4
+  same order: false
+  significant pairs: Friedman+Nemenyi 14, R_G2 11, both 9
+    both:               ACFPSO-AMPPSO_BC, ACFPSO-AMPPSO_GI, AMPPSO_BC-DPPSO, AMPPSO_BC-DUS, AMPPSO_GI-DPPSO, AMPPSO_GI-DUS, AMPPSO_GI-PSPSO, AMPPSO_GI-SPSO_AP_AD, DUS-SPSO_AP_AD
+    only Friedman:      ACFPSO-PSPSO, ACFPSO-SPSO_AP_AD, DPPSO-PSPSO, DPPSO-SPSO_AP_AD, DUS-PSPSO
+    only R_G2:          AMPPSO_BC-PSPSO, AMPPSO_BC-SPSO_AP_AD
+
+F10
+  N = 31, chi2 = 154.7834, p = 7.5299e-31, CD = 1.6176
+  DOA                 mean         SE     median  mean rank
+  AMPPSO_GI        14.0133     0.4274    13.6277      1.581
+  PSPSO            15.5206     0.6039    15.1329      2.258
+  AMPPSO_BC        17.9829     0.8074    18.1446      2.935
+  DUS              17.7520     0.4119    18.0017      3.355
+  SPSO_AP_AD       24.4944     0.6072    24.0287      5.000
+  ACFPSO           39.9337     2.4652    37.3238      6.419
+  DPPSO            39.3863     1.9046    37.7680      6.452
+  differences of the mean ranks (* = greater than CD):
+                AMPPSO_GI       PSPSO   AMPPSO_BC         DUS  SPSO_AP_AD      ACFPSO       DPPSO
+  AMPPSO_GI             -      0.677       1.355       1.774*      3.419*      4.839*      4.871*
+  PSPSO            0.677            -      0.677       1.097       2.742*      4.161*      4.194*
+  AMPPSO_BC        1.355       0.677            -      0.419       2.065*      3.484*      3.516*
+  DUS              1.774*      1.097       0.419            -      1.645*      3.065*      3.097*
+  SPSO_AP_AD       3.419*      2.742*      2.065*      1.645*           -      1.419       1.452 
+  ACFPSO           4.839*      4.161*      3.484*      3.065*      1.419            -      0.032 
+  DPPSO            4.871*      4.194*      3.516*      3.097*      1.452       0.032            -
+  mean ranks: AMPPSO_GI 1.581 < PSPSO 2.258 < AMPPSO_BC 2.935 < DUS 3.355 < SPSO_AP_AD 5.000 < ACFPSO 6.419 < DPPSO 6.452
+  R_G2:       AMPPSO_GI 1792.3 > PSPSO 1639.7 > AMPPSO_BC 1632.4 > DUS 1513.1 > SPSO_AP_AD 1420.2 > ACFPSO 1256.6 > DPPSO 1245.7
+  same order: true
+  significant pairs: Friedman+Nemenyi 13, R_G2 17, both 12
+    both:               ACFPSO-AMPPSO_BC, ACFPSO-AMPPSO_GI, ACFPSO-DUS, ACFPSO-PSPSO, AMPPSO_BC-DPPSO, AMPPSO_BC-SPSO_AP_AD, AMPPSO_GI-DPPSO, AMPPSO_GI-DUS, AMPPSO_GI-SPSO_AP_AD, DPPSO-DUS, DPPSO-PSPSO, PSPSO-SPSO_AP_AD
+    only Friedman:      DUS-SPSO_AP_AD
+    only R_G2:          ACFPSO-SPSO_AP_AD, AMPPSO_BC-AMPPSO_GI, AMPPSO_GI-PSPSO, DPPSO-SPSO_AP_AD, DUS-PSPSO
+
+F11
+  N = 31, chi2 = 107.1290, p = 8.1314e-21, CD = 1.6176
+  DOA                 mean         SE     median  mean rank
+  AMPPSO_GI         1.2565     0.0491     1.2050      2.065
+  AMPPSO_BC         1.2745     0.0780     1.1876      2.484
+  DPPSO             1.4871     0.0795     1.3441      3.548
+  SPSO_AP_AD        1.4963     0.0736     1.3375      3.935
+  ACFPSO            1.5270     0.0747     1.4481      3.968
+  PSPSO             2.1038     0.1435     1.9443      5.032
+  DUS               4.0269     0.1364     3.9493      6.968
+  differences of the mean ranks (* = greater than CD):
+                AMPPSO_GI   AMPPSO_BC       DPPSO  SPSO_AP_AD      ACFPSO       PSPSO         DUS
+  AMPPSO_GI             -      0.419       1.484       1.871*      1.903*      2.968*      4.903*
+  AMPPSO_BC        0.419            -      1.065       1.452       1.484       2.548*      4.484*
+  DPPSO            1.484       1.065            -      0.387       0.419       1.484       3.419*
+  SPSO_AP_AD       1.871*      1.452       0.387            -      0.032       1.097       3.032*
+  ACFPSO           1.903*      1.484       0.419       0.032            -      1.065       3.000*
+  PSPSO            2.968*      2.548*      1.484       1.097       1.065            -      1.935*
+  DUS              4.903*      4.484*      3.419*      3.032*      3.000*      1.935*           -
+  mean ranks: AMPPSO_GI 2.065 < AMPPSO_BC 2.484 < DPPSO 3.548 < SPSO_AP_AD 3.935 < ACFPSO 3.968 < PSPSO 5.032 < DUS 6.968
+  R_G2:       DPPSO 1560.4 > ACFPSO 1559.4 > AMPPSO_BC 1542.4 > SPSO_AP_AD 1540.6 > AMPPSO_GI 1494.6 > PSPSO 1411.2 > DUS 1391.5
+  same order: false
+  significant pairs: Friedman+Nemenyi 10, R_G2 8, both 5
+    both:               ACFPSO-DUS, AMPPSO_BC-DUS, AMPPSO_BC-PSPSO, DPPSO-DUS, DUS-SPSO_AP_AD
+    only Friedman:      ACFPSO-AMPPSO_GI, AMPPSO_GI-DUS, AMPPSO_GI-PSPSO, AMPPSO_GI-SPSO_AP_AD, DUS-PSPSO
+    only R_G2:          ACFPSO-PSPSO, DPPSO-PSPSO, PSPSO-SPSO_AP_AD
+
+F12
+  N = 31, chi2 = 65.6267, p = 3.2127e-12, CD = 1.6176
+  DOA                 mean         SE     median  mean rank
+  PSPSO             2.6000     0.1187     2.6175      2.774
+  SPSO_AP_AD        2.9049     0.0805     2.8632      3.032
+  DPPSO             2.9208     0.0999     2.8941      3.387
+  AMPPSO_GI         3.0561     0.0865     2.9035      3.774
+  ACFPSO            3.0152     0.1000     3.0567      3.871
+  AMPPSO_BC         3.2732     0.1138     3.2421      4.581
+  DUS               4.3769     0.1702     4.1101      6.581
+  differences of the mean ranks (* = greater than CD):
+                    PSPSO  SPSO_AP_AD       DPPSO   AMPPSO_GI      ACFPSO   AMPPSO_BC         DUS
+  PSPSO                 -      0.258       0.613       1.000       1.097       1.806*      3.806*
+  SPSO_AP_AD       0.258            -      0.355       0.742       0.839       1.548       3.548*
+  DPPSO            0.613       0.355            -      0.387       0.484       1.194       3.194*
+  AMPPSO_GI        1.000       0.742       0.387            -      0.097       0.806       2.806*
+  ACFPSO           1.097       0.839       0.484       0.097            -      0.710       2.710*
+  AMPPSO_BC        1.806*      1.548       1.194       0.806       0.710            -      2.000*
+  DUS              3.806*      3.548*      3.194*      2.806*      2.710*      2.000*           -
+  mean ranks: PSPSO 2.774 < SPSO_AP_AD 3.032 < DPPSO 3.387 < AMPPSO_GI 3.774 < ACFPSO 3.871 < AMPPSO_BC 4.581 < DUS 6.581
+  R_G2:       DPPSO 1537.2 > PSPSO 1535.2 > SPSO_AP_AD 1524.0 > ACFPSO 1518.9 > DUS 1506.1 > AMPPSO_BC 1440.4 > AMPPSO_GI 1438.3
+  same order: false
+  significant pairs: Friedman+Nemenyi 7, R_G2 0, both 0
+    both:               -
+    only Friedman:      ACFPSO-DUS, AMPPSO_BC-DUS, AMPPSO_BC-PSPSO, AMPPSO_GI-DUS, DPPSO-DUS, DUS-PSPSO, DUS-SPSO_AP_AD
+    only R_G2:          -
+
+=== Summary per instance (number of significant pairs of 21) ===
+  instance       chi2            p       CD Friedman sig   R_G2 sig only Friedman    only R_G2
+  F1           122.82    4.164e-24    1.618           14         10            7            3
+  F2           123.22    3.430e-24    1.618           14         10            4            0
+  F3           136.88    4.562e-27    1.618           12         10            2            0
+  F4           138.39    2.194e-27    1.618           12         10            2            0
+  F5           142.58    2.865e-28    1.618           13         10            3            0
+  F6           104.18    3.356e-20    1.618           10         10            1            1
+  F7            87.15    1.182e-16    1.618            7          9            0            2
+  F8            85.87    2.183e-16    1.618            7          6            1            0
+  F9           123.66    2.768e-24    1.618           14         11            5            2
+  F10          154.78    7.530e-31    1.618           13         17            1            5
+  F11          107.13    8.131e-21    1.618           10          8            5            3
+  F12           65.63    3.213e-12    1.618            7          0            7            0
